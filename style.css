@@ -1,0 +1,30 @@
+*{
+    margin:0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: #FCB045;
+    text-align: center;
+}
+
+h1{
+    color: #FD1D1D;
+}
+
+#inf{
+    margin-top: 1em;
+    margin-bottom: 1em;
+    color: #5145fc;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 1.5em;
+}
+
+#game{
+    border: 3px solid; 
+}
+#sco{
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 1em;
+    font-size: 1.5em;
+
+}
